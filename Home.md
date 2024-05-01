@@ -3,7 +3,7 @@ links
 
 https://github.com/VestaOfOrion/Vesta.Bay/search?l=html
 
-/html/lobby_titlescreen.html
+https://ibanknatoprad.github.io/Vesta.Bay/html/lobby_titlescreen.html
 
 links
 
