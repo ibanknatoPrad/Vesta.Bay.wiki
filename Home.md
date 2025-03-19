@@ -5,6 +5,10 @@ https://jp-minerals.org/vesta/en/download.html
 
 research turn to Cesium ©olar cells first photovoltaic remembarings
 
+https://www.youtube.com/watch?v=hvKONAzFSUg
+
+![image](https://github.com/user-attachments/assets/e851a304-290a-465b-b38e-cfe61131e516)
+
 
 Crystal Vesta JP
 
