@@ -1,4 +1,6 @@
-Welcome to the Vesta.Bay wiki!
+[Welcome to the Vesta.Bay wiki!
+](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/Home)
+
 links
 
 https://github.com/VestaOfOrion/Vesta.Bay/search?l=html
