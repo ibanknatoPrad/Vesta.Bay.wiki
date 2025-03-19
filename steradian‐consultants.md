@@ -3,6 +3,9 @@
 
 research began with Cesium ©olar cells
 
+https://en.wikipedia.org/wiki/Steradian
+
+![image](https://github.com/user-attachments/assets/c36bfe26-e406-40cc-9dcf-69c7183138a9)
 
 https://barionleg.github.io/steradian-consultants/index.html
 
