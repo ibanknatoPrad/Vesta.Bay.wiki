@@ -11,3 +11,9 @@ https://ibanknatoprad.github.io/VestaWebInterface/docs/index.html#/?id=main
 
 
 https://github.com/ibanknatoPrad/VestaWebInterface
+
+http://demo.vwi.cdgtech.one/login.php
+
+![image](https://github.com/user-attachments/assets/b0b68750-3c6f-4a32-9448-32a4bc5f41e4)
+
+https://ibanknatoprad.github.io/VestaWebInterface/install/complete.html
