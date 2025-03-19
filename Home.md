@@ -24,3 +24,8 @@ https://ibanknatoprad.github.io/Vesta.Bay/html/lobby_titlescreen.html
 links
 
 https://github.com/search?q=repo%3AVestaOfOrion%2FVesta.Bay++language%3AHTML&type=code
+
+begining of over 100 tab research Lumen etc ... tn 
+
+![image](https://github.com/user-attachments/assets/41ec9496-1901-49a2-9c5c-61ec910ef8e5)
+![image](https://github.com/user-attachments/assets/c7a1deca-758e-4f37-b110-c97a55c57dfd)
