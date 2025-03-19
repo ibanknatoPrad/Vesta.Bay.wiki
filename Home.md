@@ -1,6 +1,16 @@
 [Welcome to the Vesta.Bay wiki!
 ](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/Home)
 
+research turn to Cesium ©olar cells first photovoltaic remembarings
+
+
+Crystal Vesta JP
+
+https://ibanknatoprad.github.io/Vesta.Bay/html/table.html
+
+![image](https://github.com/user-attachments/assets/d5eb6cbe-7b9c-4b4e-a8df-b09f7732db30)
+
+
 links
 
 https://github.com/VestaOfOrion/Vesta.Bay/search?l=html
