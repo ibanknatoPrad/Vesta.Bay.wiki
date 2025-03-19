@@ -1,5 +1,9 @@
-[Welcome to the painter-network-exploration wiki!
-](https://github.com/barionleg/painter-network-exploration/wiki/)
+[Welcome to the painter-network-exploration wiki!](https://github.com/barionleg/painter-network-exploration/wiki/)
+
+https://www.instagram.com/mocikbarussben3e/
+
+![image](https://github.com/user-attachments/assets/97e98177-dd3d-439c-8e84-8c0cb38374a8)
+
 
 see main manual: https://github.com/barionleg/PainterPalette/wiki
 
