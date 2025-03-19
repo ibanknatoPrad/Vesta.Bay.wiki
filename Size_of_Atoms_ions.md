@@ -63,7 +63,17 @@ https://en.wikipedia.org/wiki/Ionic_radius
 
 ![image](https://github.com/user-attachments/assets/dc3fd4fa-c5d9-4fb5-b3c1-92820917df86)
 
+___
+___
 
+https://barionleg.github.io/ElectronVisualized/
+
+![image](https://github.com/user-attachments/assets/6f4db724-d478-48c2-8d0f-1c05f284a754)
+
+![image](https://github.com/user-attachments/assets/f5ef26c5-187b-4999-baaa-234fb717ab45)
+
+
+https://electronvisual.org/
 ___
 ___
 
@@ -92,5 +102,14 @@ https://en.wikipedia.org/wiki/Solid_angle
 
 ![image](https://github.com/user-attachments/assets/995e8e6a-eb5f-452a-af4d-d719fe36e196)
 
+___
+___
+
+Monica Wamsley's article about: OrbPro Calculates Orbits and Validates Imagery Collection with CesiumJS and Photorealistic 3D Tiles
+
+
+https://cesium.com/blog/2023/08/24/orbpro-calculates-orbits-and-validates-imagery-collection/
+
+![image](https://github.com/user-attachments/assets/9a029da7-cc1e-41f6-a1c2-af3c149c88b0)
 
 	
