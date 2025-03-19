@@ -24,6 +24,8 @@ https://github.com/barionleg/text_general-chemistry-principles-patterns-and-appl
 
 https://barionleg.github.io/text_general-chemistry-principles-patterns-and-applications-v1.0/s11-02-sizes-of-atoms-and-ions.html
 
+![image](https://github.com/user-attachments/assets/b82655ce-f42a-4b3d-b00d-6f784a02eac8)
+
 
 ___
 ___
