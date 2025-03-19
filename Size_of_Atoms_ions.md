@@ -36,6 +36,16 @@ Periodic Trends in Atomic Radii
 
 ![image](https://github.com/user-attachments/assets/76cd8a81-222a-4f40-aa7f-a1489e257cb4)
 
+___
+___
+
+https://aibolem.github.io/sansona/articles/electron-configuration.html
+
+![image](https://github.com/user-attachments/assets/88c9e61c-9f83-4543-a801-7359a5f33a98)
+
+![image](https://github.com/user-attachments/assets/9231c578-1a56-41cd-ab33-62227b61facb)
+
+https://github.com/aibolem/sansona/wiki
 
 ___
 ___
