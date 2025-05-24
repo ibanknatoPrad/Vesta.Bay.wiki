@@ -1,5 +1,17 @@
 [VESTA_Tips](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/VESTA_Tips)
 
+I guess given dates are dated in Julian Cal., because I work with Spacekit, NASA WorldWebWind, to avoid ASTEROIdES, METEORS, COMETS & OTHER SPACE GARBIdGE and everywhere over there our roots date by Julian Cal. Even each asteroid and space stone shadows are given in same standart by Julian dATE, to recognise right views and right racourses. ... anyway I think we was ca. 10 000 years ago here (once I already explain how I calculate it, thanks to my ARTZ or doctor grand parants, both gynecologistes & pediatres).
+So I just tacke on chances and showing to you result. I put over there upploading date because few weeks ago I find out a real old age things directly from space and there was date 1991 by Julian Cal. So if we goes by same way 2001 should be 6733 years ago, at same date 24 but in June. So 13 month calendar was probably before that epoque with 28*13 = 364 and my parents KB was exactly 64 on third etage ... 
+
+So, enjoy my family PUBLIC creations ...
+
+I.B.Meriç-Lövoviç
+
+https://aa.usno.navy.mil/data/JulianDate
+
+[![image](https://github.com/user-attachments/assets/dfcf8d59-fe2a-4327-a91a-eb07a26d553d)
+](https://aa.usno.navy.mil/calculated/calendardate?ID=AA&jd=2001&submit=Get+Date)
+
 <html>
 <body>
 <!--StartFragment-->
