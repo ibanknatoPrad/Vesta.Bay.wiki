@@ -7,6 +7,8 @@ So, enjoy my family PUBLIC creations ...
 
 I.B.Meriç-Lövoviç
 
+20250524 by Wilder Cal.
+
 https://aa.usno.navy.mil/data/JulianDate
 
 [![image](https://github.com/user-attachments/assets/dfcf8d59-fe2a-4327-a91a-eb07a26d553d)
