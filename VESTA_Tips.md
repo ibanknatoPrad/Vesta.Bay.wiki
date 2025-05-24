@@ -7,7 +7,7 @@ So, enjoy my family PUBLIC creations ...
 
 I.B.Meriç-Lövoviç
 
-20250524 by WoodyWilder Cal.
+20250524 by WoodyWilder Cal. of my Nateslawebis or d'BRELATViES
 
 https://aa.usno.navy.mil/data/JulianDate
 
