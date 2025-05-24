@@ -1,6 +1,10 @@
 [Welcome to the Vesta.Bay wiki!
 ](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/Home)
 
+E:\Users***\Documents\Barionleg\©heMi_ბ_ი\fy$I©Å
+
+
+
 best boucket of crystal flawors, ვისურვებდი თქვენც აქ იყვნეთ და ერთად ვიხსენებდეთ გარდასულ ეპოქებს და ვგეგმავდეთ ახალ ეპოქებში გასვლას, მაგრამ ... ჰო მართლა ჰიგიენური ჯელულები ანუ ჟელულები გავიხსენე, გადაყლაპავ ერთ ორ ცალს და მეორე დღეს ან შემდეგ აღარ დაგჭირდება TOILET PAPPER იმდენი, 
 და-BRATWURS-ებული შეუერთდება ნავთობის ქარხნებს, თუმცა არ იდარდონ, გზაში გალღვება; SAWE TჸE. See [VESTA TiPS](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/VESTA_Tips) 20250524 : 
 
