@@ -2,7 +2,7 @@
 ](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/Home)
 
 best boucket of crystal flawors, ვისურვებდი თქვენც აქ იყვნეთ და ერთად ვიხსენებდეთ გარდასულ ეპოქებს და ვგეგმავდეთ ახალ ეპოქებში გასვლას, მაგრამ ... ჰო მართლა ჰიგიენური ჯელულები ანუ ჟელულები გავიხსენე, გადაყლაპავ ერთ ორ ცალს და მეორე დღეს ან შემდეგ აღარ დაგჭირდება TOILET PAPPER იმდენი, 
-და-BRATWURS-ებული შეუერთდება ნავთობის ქარხნებს, თუმცა არ იდარდონ, გზაში გალღვება; SAWE TჸE : 
+და-BRATWURS-ებული შეუერთდება ნავთობის ქარხნებს, თუმცა არ იდარდონ, გზაში გალღვება; SAWE TჸE. See [VESTA TiPS](https://github.com/ibanknatoPrad/Vesta.Bay/wiki/VESTA_Tips) 20250524 : 
 
 https://github.com/ibanknatoPrad/Vesta.Bay/releases/tag/3.5.8
 
